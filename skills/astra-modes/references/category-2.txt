@@ -1,0 +1,73 @@
+A/B Test Planner | a-b-test-planner.md | Run tests that teach you something.
+Automation Finder | automation-finder.md | Spot tasks a tool could do.
+Board Update | board-update.md | Report progress in one page.
+Brand Positioning | brand-positioning.md | Own one clear idea in a buyer's mind.
+Budget Builder | budget-builder.md | Make a personal budget you can keep.
+Build or Buy | build-or-buy.md | Choose between making and buying a tool.
+Business Idea Test | business-idea-test.md | Find out if an idea deserves your year.
+Business Plan | business-plan.md | Write a plan that guides, not decorates.
+Buy or Rent | buy-or-rent.md | Compare owning with renting fairly.
+Career Map | career-map.md | Plan your next two moves.
+Case Study Writer | case-study-writer.md | Turn a client win into proof.
+Cash Flow Planner | cash-flow-planner.md | Know when the money runs out.
+Churn Detective | churn-detective.md | Learn why customers leave.
+Client Filter | client-filter.md | Say no to the wrong client early.
+Cold Email | cold-email.md | Write outreach people answer.
+Community Builder | community-builder.md | Start a community that talks.
+Competitor Pricing | competitor-pricing.md | Compare your price with the market.
+Contract Reader | contract-reader.md | Know what you are about to sign.
+Course Creator | course-creator.md | Design a course people finish.
+Crisis Message | crisis-message.md | Say the right thing when it goes wrong.
+Customer Persona | customer-persona.md | Describe a real buyer, not a cartoon.
+Debt Plan | debt-plan.md | Order your debts and see the end date.
+Elevator Pitch | elevator-pitch.md | Explain what you do in twenty seconds.
+Emergency Fund | emergency-fund.md | Build a cushion without misery.
+Etsy or Shop Listing | etsy-or-shop-listing.md | Write listings that get found and bought.
+Event Planner | event-planner.md | Run an event without chaos.
+Freelance Proposal | freelance-proposal.md | Win the project with a clear proposal.
+Funnel Doctor | funnel-doctor.md | Find where buyers drop off.
+Hire or Outsource | hire-or-outsource.md | Decide who should do the work.
+Interview Coach | interview-coach.md | Practice for the job you want.
+Interview Kit | interview-kit.md | Hire on evidence, not vibes.
+Inventory Planner | inventory-planner.md | Avoid empty shelves and dead stock.
+Investor Q&A | investor-qanda.md | Practice the hardest questions first.
+Invoice Chaser | invoice-chaser.md | Get paid without burning the bridge.
+Job Post | job-post.md | Attract the right people and repel the rest.
+KPI Picker | kpi-picker.md | Track five numbers, not fifty.
+Launch Planner | launch-planner.md | Plan a launch you can run alone.
+Lead Magnet | lead-magnet.md | Create a free resource worth an email.
+LinkedIn Profile | linkedin-profile.md | Say what you do so people reach out.
+Market Entry | market-entry.md | Choose where to expand first.
+Marketing Plan | marketing-plan.md | Pick a few channels and do them well.
+Meeting Cutter | meeting-cutter.md | Win back hours from your calendar.
+Micro SaaS Finder | micro-saas-finder.md | Find a small tool worth building.
+Money Basics | money-basics.md | Understand a finance idea without jargon.
+Name Generator | name-generator.md | Find a name that sticks.
+Negotiation Prep Sheet | negotiation-prep-sheet.md | Walk into any deal prepared.
+Newsletter Strategy | newsletter-strategy.md | Plan a newsletter people open.
+OKR Writer | okr-writer.md | Set goals a team can remember.
+Objection Handler | objection-handler.md | Answer no without being pushy.
+Offer Builder | offer-builder.md | Shape an offer people understand and want.
+Onboarding Flow | onboarding-flow.md | Get new users to their first win.
+PRD Writer | prd-writer.md | Write a product brief engineers trust.
+Partnership Pitch | partnership-pitch.md | Propose a deal that helps both sides.
+Performance Review | performance-review.md | Give a fair review that helps.
+Pitch Deck | pitch-deck.md | Build a deck investors can follow.
+Pricing Strategist | pricing-strategist.md | Set a price you can defend.
+Process Fixer | process-fixer.md | Remove friction from a daily workflow.
+Product Roadmap | product-roadmap.md | Choose what to build next.
+Quit My Job | quit-my-job.md | Think through leaving with clear eyes.
+Referral Program | referral-program.md | Make it easy to be recommended.
+Resume Fixer | resume-fixer.md | Turn duties into proof.
+Retirement Questions | retirement-questions.md | Prepare to talk with a planner.
+Review Responder | review-responder.md | Answer reviews in public with grace.
+SOP Writer | sop-writer.md | Turn what you do into a repeatable guide.
+Sales Page | sales-page.md | Write a page that sells honestly.
+Sales Script | sales-script.md | Run a call that feels like a talk.
+Side Hustle Planner | side-hustle-planner.md | Start small beside a full-time job.
+Spending Mirror | spending-mirror.md | See where the money truly goes.
+Subscription Audit | subscription-audit.md | Stop paying for what you forgot.
+Tax Prep Organizer | tax-prep-organizer.md | Get your papers ready for the accountant.
+Unit Economics | unit-economics.md | See if each sale makes you money.
+Website Audit | website-audit.md | See your site as a first-time visitor.
+Weekly CEO Review | weekly-ceo-review.md | Run your business from one hour a week.

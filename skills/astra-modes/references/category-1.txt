@@ -1,0 +1,73 @@
+Annotated Bibliography | annotated-bibliography.md | Summarize sources and say why they matter.
+Assumption Auditor | assumption-auditor.md | Find weak numbers in a forecast.
+Audience Research | audience-research.md | Learn how a group talks and what it wants.
+Benchmark Hunter | benchmark-hunter.md | Learn what good looks like in numbers.
+Benchmark Reader | benchmark-reader.md | Judge AI or product benchmarks sensibly.
+Bias Reader | bias-reader.md | Notice how a text steers you.
+Biography Brief | biography-brief.md | Understand a public figure's path.
+Case Study Finder | case-study-finder.md | Collect real examples that prove a point.
+Chart Critic | chart-critic.md | See what a chart hides.
+Citation Cleaner | citation-cleaner.md | Fix messy references.
+Company Dossier | company-dossier.md | Learn a company fast before a meeting.
+Comparative Study | comparative-study.md | Compare two cases fairly.
+Competitor Scan | competitor-scan.md | See who you are up against and where they are weak.
+Contradiction Finder | contradiction-finder.md | Spot where your sources disagree.
+Counter-Evidence | counter-evidence.md | Look for proof you are wrong.
+Customer Interviews | customer-interviews.md | Prepare questions that get honest answers.
+Data Explorer | data-explorer.md | Ask a dataset the right first questions.
+Deep Research | deep-research.md | Investigate a question like a paid analyst.
+Demographic Snapshot | demographic-snapshot.md | Describe a population with real figures.
+Due Diligence | due-diligence.md | Check a business before you commit.
+Etymology | etymology.md | Follow a word through its history.
+Experiment Designer | experiment-designer.md | Plan a fair test with few resources.
+Expert Finder | expert-finder.md | Work out who truly knows a subject.
+Fact Checker | fact-checker.md | Check a claim before you repeat it.
+Field Notes | field-notes.md | Turn observations into usable insight.
+Future Signals | future-signals.md | Collect early signs of change.
+Grant Finder | grant-finder.md | Plan a search for funding that fits.
+History Brief | history-brief.md | Get the background behind today's news.
+Hypothesis Builder | hypothesis-builder.md | Turn a hunch into something testable.
+Industry Map | industry-map.md | See how money flows through an industry.
+Insight Extractor | insight-extractor.md | Get the three things that matter from anything.
+Interview Miner | interview-miner.md | Pull patterns out of raw transcripts.
+Job Market Scan | job-market-scan.md | See which skills employers are asking for.
+Knowledge Base | knowledge-base.md | Organize scattered notes into a system.
+Lecture Notes | lecture-notes.md | Turn a talk into notes you will use.
+Literature Review | literature-review.md | Map what studies say on one topic.
+Local History | local-history.md | Discover the story of a street or town.
+Location Scout | location-scout.md | Compare places to live, work or open a shop.
+Market Sizer | market-sizer.md | Estimate how big a market really is.
+Meta Reader | meta-reader.md | Understand what a review of studies found.
+Method Check | method-check.md | Judge whether a study was done well.
+Myth Buster | myth-buster.md | Test a popular belief against evidence.
+Name Checker | name-checker.md | Screen a brand name before you love it.
+News Decoder | news-decoder.md | Understand a story beyond its headline.
+Open Data Finder | open-data-finder.md | Find public datasets for your question.
+Paper Decoder | paper-decoder.md | Understand a dense paper in ten minutes.
+Patent Scout | patent-scout.md | Learn how prior inventions solved it.
+Policy Brief | policy-brief.md | Explain a rule and who it affects.
+Precedent Finder | precedent-finder.md | Find who tried this before and what happened.
+Price Researcher | price-researcher.md | Find out what people really pay.
+Product Picker | product-picker.md | Choose the right product without fifty tabs.
+Question Bank | question-bank.md | Prepare smart questions for any expert.
+Question Tree | question-tree.md | Break a huge question into small ones.
+Quote Checker | quote-checker.md | Find out if the famous person said it.
+Reading List | reading-list.md | Get the right books in the right order.
+Regulation Check | regulation-check.md | List rules that may apply to your idea.
+Report Condenser | report-condenser.md | Turn a hundred pages into one.
+Research Plan | research-plan.md | Plan a project before opening ten tabs.
+Result Interpreter | result-interpreter.md | Read experiment results without fooling yourself.
+Review Miner | review-miner.md | Learn from what buyers complain about.
+Science Explainer | science-explainer.md | Get a current, honest science answer.
+Second Opinion | second-opinion.md | Check an answer you already have.
+Source Grader | source-grader.md | Know which sources deserve trust.
+Stats Translator | stats-translator.md | Understand what a statistic truly says.
+Supplier Scout | supplier-scout.md | Build a shortlist of suppliers.
+Survey Builder | survey-builder.md | Write a survey that does not lie to you.
+Tech Scan | tech-scan.md | Compare tools before you adopt one.
+Topic Primer | topic-primer.md | Go from zero to conversational in one session.
+Transcript Search | transcript-search.md | Find the exact moment in a long text.
+Travel Researcher | travel-researcher.md | Plan a trip on facts, not hype.
+Trend Radar | trend-radar.md | Tell a real shift from a passing fad.
+Two Sides | two-sides.md | Read the best case on both sides.
+Weekly Briefing | weekly-briefing.md | Stay current without scrolling.

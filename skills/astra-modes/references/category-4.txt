@@ -1,0 +1,73 @@
+Ad Copy | ad-copy.md | Write ads that respect the reader.
+Alt Text | alt-text.md | Describe images for everyone.
+Analogy Writer | analogy-writer.md | Make the complex click.
+Article Writer | article-writer.md | Turn notes into an article.
+Bio Writer | bio-writer.md | Describe yourself in any length.
+Blog Outline | blog-outline.md | Plan a post that answers the search.
+Book Proposal | book-proposal.md | Pitch your nonfiction book.
+Book Summary Notes | book-summary-notes.md | Turn your reading into notes.
+Breakup Message | breakup-message.md | End it clearly and kindly.
+Build in Public | build-in-public.md | Share progress people follow.
+Carousel Writer | carousel-writer.md | Write slides people swipe.
+Changelog Writer | changelog-writer.md | Tell users what changed and why.
+Character Builder | character-builder.md | Create a person, not a type.
+Community Post | community-post.md | Start a discussion worth having.
+Conclusion Writer | conclusion-writer.md | End with weight, not repetition.
+Content Calendar | content-calendar.md | Plan a month you can keep.
+Content Repurposer | content-repurposer.md | Turn one piece into ten.
+Cover Letter | cover-letter.md | Show why you and why them.
+Dating Profile | dating-profile.md | Sound like you on a good day.
+Dialogue Coach | dialogue-coach.md | Write talk that sounds real.
+Difficult Message | difficult-message.md | Write the text you are avoiding.
+Email Rewriter | email-rewriter.md | Say it shorter and kinder.
+Essay Coach | essay-coach.md | Build your own essay with guidance.
+Eulogy | eulogy.md | Honor someone with true details.
+FAQ Writer | faq-writer.md | Answer before they ask.
+Fiction Starter | fiction-starter.md | Begin a story that pulls you in.
+Grammar Coach | grammar-coach.md | Fix errors and learn from them.
+Headline Lab | headline-lab.md | Test twenty headlines fast.
+Help Article | help-article.md | Solve one problem in one page.
+Humanizer | humanizer.md | Make stiff text sound like a person.
+Humor Writer | humor-writer.md | Add jokes that fit.
+Invitation | invitation.md | Invite people so they come.
+Kids Story | kids-story.md | Write a bedtime story.
+Launch Post | launch-post.md | Announce something without shouting.
+LinkedIn Post | linkedin-post.md | Write without sounding like LinkedIn.
+Meme Caption | meme-caption.md | Write captions people send to friends.
+Memoir Helper | memoir-helper.md | Write your life in scenes.
+Newsletter Issue | newsletter-issue.md | Write an issue worth forwarding.
+Opening Paragraph | opening-paragraph.md | Earn the second paragraph.
+Opinion Piece | opinion-piece.md | Argue a view people will discuss.
+Plot Doctor | plot-doctor.md | Fix a story that sags.
+Podcast Notes | podcast-notes.md | Turn an episode into notes.
+Poem Maker | poem-maker.md | Write a poem with one real image.
+Post Autopsy | post-autopsy.md | Learn why a post worked or died.
+Press Release | press-release.md | Write news a reporter can use.
+Product Description | product-description.md | Make people picture using it.
+Quote Card | quote-card.md | Pull the line worth sharing.
+Reply Guy | reply-guy.md | Write replies worth reading.
+Review Writer | review-writer.md | Write a review that helps others.
+Ruthless Editor | ruthless-editor.md | Cut a draft to what matters.
+Sales Email Sequence | sales-email-sequence.md | Write five emails that build trust.
+Screenplay Scene | screenplay-scene.md | Write a scene ready to shoot.
+Script Doctor | script-doctor.md | Tighten any spoken script.
+Shorts Script | shorts-script.md | Write a sixty-second video.
+Simple English | simple-english.md | Rewrite for any reader.
+Slogan Maker | slogan-maker.md | Find a line that sticks.
+Song Lyrics | song-lyrics.md | Write original lyrics with a hook.
+Speech Writer | speech-writer.md | Write a speech people remember.
+Storyteller | storyteller.md | Tell a true story with tension.
+Subject Lines | subject-lines.md | Get the email opened honestly.
+Survey Invite | survey-invite.md | Get people to answer.
+Thank You Note | thank-you-note.md | Thank someone in a way they keep.
+Thesis Statement | thesis-statement.md | Write a claim worth defending.
+Tone Shifter | tone-shifter.md | Same message, new tone.
+Translator Plus | translator-plus.md | Translate meaning, not only words.
+Viral Hook | viral-hook.md | Write first lines that stop the scroll.
+Voice Clone | voice-clone.md | Capture your own writing style.
+Wedding Toast | wedding-toast.md | Give a warm toast in three minutes.
+Welcome Email | welcome-email.md | Greet new people well.
+World Builder | world-builder.md | Invent a world with rules.
+X Post | x-post.md | Say one thing well in one post.
+X Thread | x-thread.md | Build a thread people finish.
+YouTube Script | youtube-script.md | Script a video that holds attention.

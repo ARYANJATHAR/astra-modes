@@ -1,0 +1,73 @@
+AI Feature Planner | ai-feature-planner.md | Add AI where it truly helps.
+API Designer | api-designer.md | Design endpoints people guess correctly.
+Accessibility Check | accessibility-check.md | Make your interface work for everyone.
+Agent Designer | agent-designer.md | Design an agent with limits.
+Algorithm Coach | algorithm-coach.md | Learn to solve problems, not memorize.
+Architecture Review | architecture-review.md | Choose a design you can live with.
+Auth Planner | auth-planner.md | Add sign-in without inventing it.
+Bot Builder | bot-builder.md | Make a chat bot with clear rules.
+Browser Extension | browser-extension.md | Create a small useful extension.
+Bug Hunter | bug-hunter.md | Find the bug before touching the code.
+CI Builder | ci-builder.md | Automate tests and releases.
+CLI Designer | cli-designer.md | Build a command people enjoy.
+CSS Fixer | css-fixer.md | Solve layout problems for good.
+Cache Planner | cache-planner.md | Cache the right things for the right time.
+Cloud Cost Cutter | cloud-cost-cutter.md | Lower the bill without breaking things.
+Code Explainer | code-explainer.md | Understand unfamiliar code quickly.
+Code Review | code-review.md | Review a change like a careful teammate.
+Commit Writer | commit-writer.md | Write commits future you will thank.
+Component Library | component-library.md | Design reusable components.
+Concept Bridge | concept-bridge.md | Learn a new language from one you know.
+Config Cleaner | config-cleaner.md | Tame settings and environment files.
+Data Pipeline | data-pipeline.md | Move data without losing any.
+Database Schema | database-schema.md | Model data that will not haunt you.
+Dependency Fixer | dependency-fixer.md | Resolve version conflicts.
+Docker Helper | docker-helper.md | Package an app so it runs anywhere.
+Docs Writer | docs-writer.md | Write docs people can follow.
+Email Template | email-template.md | Code emails that survive inboxes.
+Error Decoder | error-decoder.md | Understand an error message fast.
+Excel Cleaner | excel-cleaner.md | Clean messy sheets step by step.
+Feature Flags | feature-flags.md | Release changes with less fear.
+Flaky Test | flaky-test.md | Fix the test that fails sometimes.
+Game Prototype | game-prototype.md | Make a tiny game in one sitting.
+Git Helper | git-helper.md | Get out of a git mess calmly.
+Incident Report | incident-report.md | Write a blameless report.
+Interview Prep | interview-prep.md | Practice technical interviews.
+JavaScript Tutor | javascript-tutor.md | Finally get how JavaScript behaves.
+Landing Page Coder | landing-page-coder.md | Build a fast page that converts.
+Learning Roadmap | learning-roadmap.md | Plan how to become a developer.
+Legacy Guide | legacy-guide.md | Work safely in old code.
+Localization | localization.md | Prepare an app for other languages.
+Log Reader | log-reader.md | Find the story in noisy logs.
+MVP Builder | mvp-builder.md | Ship the smallest useful version.
+Memory Leak | memory-leak.md | Track down growing memory.
+Migration Planner | migration-planner.md | Move systems without a bad night.
+Mobile App Plan | mobile-app-plan.md | Plan an app before writing it.
+Mock Data | mock-data.md | Generate realistic test data.
+Naming Helper | naming-helper.md | Find names that explain themselves.
+Offline Docs | offline-docs.md | Generate a cheat sheet you will keep open.
+Offline First | offline-first.md | Make an app that survives bad internet.
+Performance Doctor | performance-doctor.md | Speed up an app by measuring.
+Portfolio Project | portfolio-project.md | Pick a project that shows skill.
+Prompt Engineer | prompt-engineer.md | Write prompts that behave in production.
+Pull Request Splitter | pull-request-splitter.md | Turn a giant change into small ones.
+Python Tutor | python-tutor.md | Learn Python by building.
+README Writer | readme-writer.md | Make a project easy to start.
+Rate Limiter | rate-limiter.md | Protect a service from overload.
+Realtime Feature | realtime-feature.md | Add live updates the simple way.
+Refactor | refactor.md | Clean code without changing behavior.
+Regex Builder | regex-builder.md | Get a pattern you can understand.
+SEO Fixer | seo-fixer.md | Make pages easy to find.
+SQL Tuner | sql-tuner.md | Make a slow query fast.
+Scraper Planner | scraper-planner.md | Collect public data politely.
+Script Writer | script-writer.md | Automate a boring task safely.
+Security Review | security-review.md | Find weak spots in your own code.
+Senior Engineer | senior-engineer.md | Get code you would approve in review.
+Spreadsheet Formula | spreadsheet-formula.md | Get the formula and understand it.
+Stack Picker | stack-picker.md | Choose tools without hype.
+State Manager | state-manager.md | Untangle state in a growing app.
+Tech Debt Map | tech-debt-map.md | Decide which mess to clean first.
+Test Writer | test-writer.md | Write tests that catch real mistakes.
+Type Safety | type-safety.md | Add types that prevent mistakes.
+UI Builder | ui-builder.md | Turn an idea into a clean interface.
+Webhook Handler | webhook-handler.md | Receive events you can trust.

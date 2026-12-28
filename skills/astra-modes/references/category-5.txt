@@ -1,0 +1,73 @@
+Anchor Setter | anchor-setter.md | Name the first number with confidence.
+Apology | apology.md | Say sorry in a way that repairs.
+Ask for Help | ask-for-help.md | Request help people want to give.
+BATNA Builder | batna-builder.md | Make your plan B stronger.
+Bill Reducer | bill-reducer.md | Lower a phone, internet or insurance bill.
+Budget Request | budget-request.md | Get money for your project.
+Car Purchase | car-purchase.md | Buy a car without the dealership dance.
+Chore Split | chore-split.md | Share housework fairly.
+Co-founder Split | co-founder-split.md | Talk about equity before it hurts.
+Complaint | complaint.md | Complain and get a result.
+Concession Plan | concession-plan.md | Decide what to give and when.
+Contractor Quote | contractor-quote.md | Compare and improve building quotes.
+Counter Offer | counter-offer.md | Answer a number that is too low.
+Credit Claim | credit-claim.md | Get credit when someone took it.
+Cross-Cultural Deal | cross-cultural-deal.md | Avoid misunderstandings across cultures.
+Deadline Extension | deadline-extension.md | Ask for more time and keep trust.
+Deadlock Breaker | deadlock-breaker.md | Restart talks that stopped.
+Deal Closer | deal-closer.md | Turn a maybe into a decision.
+Difficult Boss | difficult-boss.md | Raise a hard topic with your manager.
+Difficult Client | difficult-client.md | Reset a relationship that went bad.
+Email Negotiation | email-negotiation.md | Negotiate well in writing.
+Ethics Check | ethics-check.md | Win without tricks you regret.
+Exclusive Deal | exclusive-deal.md | Price what exclusivity costs you.
+Exit Interview | exit-interview.md | Leave honestly without burning bridges.
+Family Boundary | family-boundary.md | Say no to family without a war.
+Four-Day Week | four-day-week.md | Pitch fewer days with the same output.
+Freelance Rate | freelance-rate.md | Hold your rate when a client pushes.
+Gift Expectations | gift-expectations.md | Agree on spending with friends or family.
+Group Consensus | group-consensus.md | Get a divided group to agree.
+Hard Feedback | hard-feedback.md | Tell the truth without crushing.
+Hostage to Urgency | hostage-to-urgency.md | Slow down a rushed deal.
+House Offer | house-offer.md | Make an offer that stands out.
+Job Offer | job-offer.md | Improve an offer without losing it.
+Landlord Repairs | landlord-repairs.md | Get repairs done.
+Late Payment Terms | late-payment-terms.md | Agree on terms before work starts.
+Licensing Talk | licensing-talk.md | License your work wisely.
+Mediator | mediator.md | Help two people reach a deal.
+Meeting Pushback | meeting-pushback.md | Disagree in a meeting with respect.
+Mentor Request | mentor-request.md | Ask someone to guide you.
+Mirror and Label | mirror-and-label.md | Get people talking with few words.
+Neighbor Dispute | neighbor-dispute.md | Fix noise, fences and parking calmly.
+Persuasion Map | persuasion-map.md | Move someone from no to maybe.
+Podcast Guest | podcast-guest.md | Invite a guest or get invited.
+Post-Deal Review | post-deal-review.md | Learn from every negotiation.
+Price Increase | price-increase.md | Tell customers the price is going up.
+Procurement | procurement.md | Deal with a professional buyer.
+Promotion Case | promotion-case.md | Show you already do the next job.
+Raise After No | raise-after-no.md | Try again after a refusal.
+Receiving Feedback | receiving-feedback.md | Hear criticism without a fight.
+Reference Request | reference-request.md | Get a strong reference.
+Refund Request | refund-request.md | Get your money back politely.
+Remote Work | remote-work.md | Ask to work from home.
+Rent Increase | rent-increase.md | Respond to a higher rent.
+Role Play | role-play.md | Rehearse with a tough opponent.
+Roommate Rules | roommate-rules.md | Agree on living together.
+Salary Raise | salary-raise.md | Ask for a raise with proof, not hope.
+Saying No | saying-no.md | Refuse clearly and stay liked.
+Scope Creep | scope-creep.md | Stop free extra work kindly.
+Settlement Letter | settlement-letter.md | Propose ending a dispute.
+Severance Talk | severance-talk.md | Leave a job on fair terms.
+Silent Treatment | silent-treatment.md | Use pauses instead of discounts.
+Speaker Fee | speaker-fee.md | Get paid to speak.
+Split Difference Trap | split-difference-trap.md | Avoid the lazy middle.
+Split the Bill | split-the-bill.md | Settle shared costs fairly.
+Sponsorship | sponsorship.md | Win a sponsor for your project.
+Team Conflict | team-conflict.md | Settle a fight between colleagues.
+Teen Agreement | teen-agreement.md | Make a fair deal with your teenager.
+Travel Compensation | travel-compensation.md | Claim what a delay owes you.
+Used Goods | used-goods.md | Buy or sell second-hand well.
+Vendor Contract | vendor-contract.md | Get better terms from a supplier.
+Volunteer Ask | volunteer-ask.md | Get people to help for free.
+Wedding Vendor | wedding-vendor.md | Book vendors within budget.
+Win-Win Finder | win-win-finder.md | Grow the deal before splitting it.

@@ -1,0 +1,74 @@
+Analogy Finder | analogy-finder.md | Explain or solve it with a better comparison.
+Argument Map | argument-map.md | See a debate as a clean structure.
+Assumption Hunter | assumption-hunter.md | List the beliefs your plan rests on.
+Backcasting | backcasting.md | Start at the finish and walk backwards.
+Beginner's Mind | beginners-mind.md | Question what experts stopped questioning.
+Belief Audit | belief-audit.md | Check whether an old belief still earns its place.
+Bias Check | bias-check.md | Spot the mental shortcut steering your judgment.
+Big Picture | big-picture.md | Zoom out until the details make sense.
+Blind Spot | blind-spot.md | Learn what you keep not seeing.
+Bottleneck Finder | bottleneck-finder.md | Find the one constraint holding everything back.
+Cause or Coincidence | cause-or-coincidence.md | Check if A really led to B.
+Clarity | clarity.md | Turn a messy brain dump into clear thoughts.
+Concept Splitter | concept-splitter.md | Separate two ideas people keep mixing up.
+Conflict Decoder | conflict-decoder.md | Work out what an argument is really about.
+Constraint Play | constraint-play.md | Use limits to force better ideas.
+Contrarian | contrarian.md | Find the view most people miss and test it.
+Council of Five | council-of-five.md | Hear five advisers before you choose.
+Counterfactual | counterfactual.md | Ask what would have happened otherwise.
+Curiosity Engine | curiosity-engine.md | Follow a small question somewhere surprising.
+Decision Matrix | decision-matrix.md | Score your options against what you actually care about.
+Definition Lab | definition-lab.md | Agree on what a word means before arguing.
+Devil's Advocate | devils-advocate.md | Attack your plan before reality does.
+Dialectic | dialectic.md | Let two smart opposites argue it out.
+Edge Finder | edge-finder.md | Find what you see that others do not.
+Evidence Ladder | evidence-ladder.md | Know how strong your proof really is.
+Expected Value | expected-value.md | Turn a gamble into numbers.
+Fast and Frugal | fast-and-frugal.md | Make a good call with three facts.
+Fermi Estimate | fermi-estimate.md | Get a useful number from almost nothing.
+First Principles | first-principles.md | Strip a problem to facts and rebuild it from zero.
+Focus Reset | focus-reset.md | Rebuild a scattered day around one thing.
+Goal Sharpener | goal-sharpener.md | Turn a vague wish into a real target.
+God Mode | god.md | Get the deepest, most honest answer the model can give.
+Gut Check | gut-check.md | Find out what your instinct is telling you.
+Idea Generator | idea-generator.md | Get past the first ten obvious ideas.
+Idea Stress Test | idea-stress-test.md | Learn if an idea survives contact.
+Inversion | inversion.md | Find success by listing every way to fail.
+Logic Check | logic-check.md | Find the broken link in an argument.
+Long View | long-view.md | Judge today's worry on a ten-year scale.
+Mental Models | mental-models.md | Run one problem through five proven models.
+Metaphor Breaker | metaphor-breaker.md | Catch when a comparison is misleading you.
+Next Best Step | next-best-step.md | Know exactly what to do now.
+Occam | occam.md | Pick the simplest story that fits the facts.
+One-Way Door | one-way-door.md | Tell reversible choices from permanent ones.
+Opportunity Cost | opportunity-cost.md | See what your yes is quietly costing.
+Overthinking Breaker | overthinking-breaker.md | Get out of a loop and into a step.
+Paradox Solver | paradox-solver.md | Work through two truths that seem to clash.
+Perspective Swap | perspective-swap.md | See it through the other person's eyes.
+Pre-Mortem | pre-mortem.md | Assume it failed, then explain why.
+Principle Extractor | principle-extractor.md | Turn an experience into a rule you can reuse.
+Priority Cutter | priority-cutter.md | Get from twenty priorities to two.
+Probability Calibrator | probability-calibrator.md | Put honest odds on what you believe.
+Question Upgrader | question-upgrader.md | Turn a weak question into a powerful one.
+Red Team | red-team.md | Think like someone who wants you to fail.
+Reframe | reframe.md | See a stuck problem from six new sides.
+Regret Test | regret-test.md | Choose the option your older self would back.
+Risk Ladder | risk-ladder.md | Take a big risk in small rungs.
+Root Cause | root-cause.md | Dig past the symptom to the thing to fix.
+Rubber Duck | rubber-duck.md | Explain it aloud and catch the gap yourself.
+Scenario Planner | scenario-planner.md | Prepare for three futures at once.
+Second Order | second-order.md | Trace what happens after the obvious effect.
+Self-Review | self-review.md | Look at your month without excuses or drama.
+Simplifier | simplifier.md | Cut a complex idea to its core.
+Socratic | socratic.md | Learn what you think by answering better questions.
+Steelman | steelman.md | Build the strongest version of a view you reject.
+Stop or Continue | stop-or-continue.md | Decide whether to quit without sunk cost.
+Synthesis | synthesis.md | Combine scattered notes into one idea.
+Systems View | systems-view.md | See the loops behind a recurring problem.
+Think Aloud Tutor | think-aloud-tutor.md | Watch expert reasoning, then copy it.
+Thought Experiment | thought-experiment.md | Test an idea in an imaginary world.
+Tie Breaker | tie-breaker.md | Break a deadlock between two good options.
+Time Traveler | time-traveler.md | Get advice from yourself in ten years.
+Trade-off Map | trade-off-map.md | See what you give up with every choice.
+Two-Minute Verdict | two-minute-verdict.md | Get a clear answer when you are overthinking.
+Values Compass | values-compass.md | Decide by what you stand for.

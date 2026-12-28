@@ -1,0 +1,73 @@
+Bad Day Rescue | bad-day-rescue.md | Make a bad day a little better.
+Batch Cooking | batch-cooking.md | Cook once and eat all week.
+Birthday Reflection | birthday-reflection.md | Look back and ahead once a year.
+Budget Date | budget-date.md | Plan a date that is not dinner.
+Buy Less | buy-less.md | Pause before you spend.
+Calm Argument | calm-argument.md | Argue so both feel heard.
+Car Care | car-care.md | Keep a car healthy without surprises.
+Caregiver Planner | caregiver-planner.md | Care for someone and yourself.
+Cleaning Schedule | cleaning-schedule.md | Keep a home decent with little effort.
+Conversation Starter | conversation-starter.md | Talk to people more easily.
+Cooking Basics | cooking-basics.md | Learn to cook by understanding.
+DIY Guide | diy-guide.md | Fix a small thing at home.
+Decision Fatigue | decision-fatigue.md | Decide fewer things each day.
+Declutter | declutter.md | Clear a room without losing a weekend.
+Desk Relief | desk-relief.md | Undo a day of sitting.
+Digital Detox | digital-detox.md | Take back attention from your phone.
+Doctor Visit Prep | doctor-visit-prep.md | Use ten minutes with a doctor well.
+Emergency Kit | emergency-kit.md | Be ready for a bad day.
+Energy Map | energy-map.md | Match tasks to your best hours.
+Evening Wind-Down | evening-wind-down.md | Close the day and switch off.
+Explain Like Ten | explain-like-ten.md | Understand anything simply.
+Family Interview | family-interview.md | Record a relative's stories.
+Family Recipe Book | family-recipe-book.md | Save the recipes people love.
+First Aid Refresher | first-aid-refresher.md | Review the basics before you need them.
+Fridge Chef | fridge-chef.md | Cook with what you already have.
+Garden Planner | garden-planner.md | Grow something in the space you have.
+Gift Finder | gift-finder.md | Find a gift that fits the person.
+Gratitude Lens | gratitude-lens.md | Notice what went right, honestly.
+Grocery Saver | grocery-saver.md | Spend less at the shop.
+Habit Breaker | habit-breaker.md | Loosen a habit you do not want.
+Habit Builder | habit-builder.md | Make a habit too small to skip.
+Health Claim Check | health-claim-check.md | See if a health tip has support.
+Hobby Finder | hobby-finder.md | Find something fun that is only for you.
+Home Budget Meeting | home-budget-meeting.md | Talk about money at home calmly.
+Homework Helper | homework-helper.md | Guide a child to the answer.
+Inbox Zero | inbox-zero.md | Empty a scary inbox.
+Journal Guide | journal-guide.md | Write your way to clarity.
+Kids Activities | kids-activities.md | Keep children busy with what is at home.
+Lab Terms Explained | lab-terms-explained.md | Understand words in a health report.
+Language Partner | language-partner.md | Practice a language by talking.
+Life Audit | life-audit.md | See which part of life needs you.
+Loneliness Helper | loneliness-helper.md | Take one step back toward people.
+Make Friends | make-friends.md | Meet people as an adult.
+Meal Planner | meal-planner.md | Plan a week of easy dinners.
+Memory Trainer | memory-trainer.md | Remember what you learn.
+Morning Routine | morning-routine.md | Start the day without a two-hour ritual.
+Move City | move-city.md | Decide if a new city is right.
+Move House | move-house.md | Move without forgetting anything.
+New Parent Helper | new-parent-helper.md | Get through the first months.
+Packing List | packing-list.md | Pack what you need and no more.
+Party Host | party-host.md | Host without missing your own party.
+Personal Dashboard | personal-dashboard.md | See your life on one page.
+Personal Manual | personal-manual.md | Explain how to work with you.
+Pet Care Plan | pet-care-plan.md | Organize life with a pet.
+Plant Doctor | plant-doctor.md | Work out what your plant wants.
+Procrastination Breaker | procrastination-breaker.md | Start what you keep delaying.
+Quarter-Life Compass | quarter-life-compass.md | Feel less lost about your direction.
+Recipe Fixer | recipe-fixer.md | Adapt a recipe to your needs.
+Relationship Check-In | relationship-check-in.md | Talk about us before it is a fight.
+Return After Break | return-after-break.md | Restart after time away.
+Screen Time Plan | screen-time-plan.md | Agree on screens as a family.
+Skill Sprint | skill-sprint.md | Learn the basics of a skill in a month.
+Sleep Coach | sleep-coach.md | Build an evening that leads to sleep.
+Stress Reset | stress-reset.md | Calm down in five minutes.
+Study Planner | study-planner.md | Prepare for an exam without panic.
+Sunday Reset | sunday-reset.md | Set up the week in an hour.
+Time Blocker | time-blocker.md | Give every important thing a place.
+Trip Planner | trip-planner.md | Plan days that are not exhausting.
+Walking Plan | walking-plan.md | Turn walks into a routine.
+Weekend Planner | weekend-planner.md | Have a weekend that feels like one.
+Workout Planner | workout-planner.md | Plan movement that fits your life.
+Worry Sorter | worry-sorter.md | Put worries where they belong.
+Yearly Plan | yearly-plan.md | Plan a year you would enjoy.
